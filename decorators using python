@@ -1,0 +1,10 @@
+def decorators_name(func):
+def wrapper():
+print("Namskara karnataka!")
+func()
+print("take care")
+return wrappers
+@decorators_name
+def intro():
+print(" i am nayana")
+intro()
